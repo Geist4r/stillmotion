@@ -1,0 +1,26 @@
+{
+  "name": "stillmotion",
+  "version": "0.1.0",
+  "description": "Turn a still image into a cinematic Ken Burns clip — eased pan/zoom, blurred letterbox background, optional GPU-native zoom via a hand-written OpenCL kernel.",
+  "type": "module",
+  "bin": {
+    "stillmotion": "src/cli.mjs"
+  },
+  "scripts": {
+    "sample": "node src/cli.mjs examples/sample.png -o examples/sample.mp4 --flash",
+    "make-sample-image": "node src/make-sample-image.mjs"
+  },
+  "keywords": [
+    "ken-burns",
+    "video",
+    "ffmpeg",
+    "zoompan",
+    "opencl",
+    "slideshow",
+    "image-to-video"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

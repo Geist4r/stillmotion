@@ -1,0 +1,7 @@
+node_modules/
+*.log
+
+# Generated artifacts
+examples/*.mp4
+examples/sample.png
+*.mp4
